@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Run work directories (regenerable; committed results live in results/*.json)
+results/_demo_work/
+results/_experiment_work/
+results/_bench_work/
+
+# Local env
+.env
+
+# OS
+.DS_Store

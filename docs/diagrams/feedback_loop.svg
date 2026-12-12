@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="500" viewBox="0 0 1700 500" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+<rect width="1700" height="500" fill="#0d1117"/>
+<text x="850.0" y="40" font-size="20" fill="#e6edf3" font-weight="bold" text-anchor="middle">the recursive feedback loop</text>
+<rect x="60" y="100" width="300" height="56" rx="6" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="210.0" y="133.0" font-size="14" fill="#e6edf3" font-weight="normal" text-anchor="middle">experience</text>
+<line x1="360" y1="128.0" x2="400" y2="128.0" stroke="#8b949e" stroke-width="1.5"/>
+<rect x="400" y="100" width="300" height="56" rx="6" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="550.0" y="133.0" font-size="14" fill="#e6edf3" font-weight="normal" text-anchor="middle">institutional memory</text>
+<line x1="700" y1="128.0" x2="740" y2="128.0" stroke="#8b949e" stroke-width="1.5"/>
+<rect x="740" y="100" width="300" height="56" rx="6" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="890.0" y="133.0" font-size="14" fill="#e6edf3" font-weight="normal" text-anchor="middle">diagnosis</text>
+<line x1="1040" y1="128.0" x2="1080" y2="128.0" stroke="#8b949e" stroke-width="1.5"/>
+<rect x="1080" y="100" width="300" height="56" rx="6" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="1230.0" y="133.0" font-size="14" fill="#e6edf3" font-weight="normal" text-anchor="middle">research</text>
+<line x1="1380" y1="128.0" x2="1420" y2="128.0" stroke="#8b949e" stroke-width="1.5"/>
+<rect x="1420" y="100" width="300" height="56" rx="6" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="1570.0" y="133.0" font-size="14" fill="#e6edf3" font-weight="normal" text-anchor="middle">proposal</text>
+<line x1="1570.0" y1="156" x2="1570.0" y2="276" stroke="#8b949e" stroke-width="1.5"/>
+<rect x="1420" y="276" width="300" height="56" rx="6" fill="#161b22" stroke="#d29922" stroke-width="1.5"/>
+<text x="1570.0" y="309.0" font-size="14" fill="#e6edf3" font-weight="normal" text-anchor="middle">authorization</text>
+<line x1="1420" y1="304.0" x2="1380" y2="304.0" stroke="#8b949e" stroke-width="1.5"/>
+<rect x="1080" y="276" width="300" height="56" rx="6" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="1230.0" y="309.0" font-size="14" fill="#e6edf3" font-weight="normal" text-anchor="middle">implementation</text>
+<line x1="1080" y1="304.0" x2="1040" y2="304.0" stroke="#8b949e" stroke-width="1.5"/>
+<rect x="740" y="276" width="300" height="56" rx="6" fill="#161b22" stroke="#d29922" stroke-width="1.5"/>
+<text x="890.0" y="309.0" font-size="14" fill="#e6edf3" font-weight="normal" text-anchor="middle">independent evaluation</text>
+<line x1="740" y1="304.0" x2="700" y2="304.0" stroke="#8b949e" stroke-width="1.5"/>
+<rect x="400" y="276" width="300" height="56" rx="6" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="550.0" y="309.0" font-size="14" fill="#e6edf3" font-weight="normal" text-anchor="middle">updated operational system</text>
+<line x1="400" y1="304.0" x2="360" y2="304.0" stroke="#8b949e" stroke-width="1.5"/>
+<rect x="60" y="276" width="300" height="56" rx="6" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="210.0" y="309.0" font-size="14" fill="#e6edf3" font-weight="normal" text-anchor="middle">new experience</text>
+<path d="M 210 332 C 210 366, 210 366, 210 332" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="850.0" y="392" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="middle">the loop repeats — and a change to the improvement process is itself evaluated under criteria it cannot unilaterally modify</text>
+<text x="850.0" y="416" font-size="12" fill="#d29922" font-weight="normal" text-anchor="middle">gold = steps the improvement path cannot control</text>
+</svg>

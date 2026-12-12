@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="630" viewBox="0 0 1180 630" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+<rect width="1180" height="630" fill="#0d1117"/>
+<text x="590.0" y="44" font-size="22" fill="#e6edf3" font-weight="bold" text-anchor="middle">governed-self-improvement — architecture</text>
+<text x="590.0" y="70" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="middle">the system may improve its machinery; it may not redefine what judges it</text>
+<rect x="60" y="100" width="480" height="320" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<text x="76" y="126" font-size="13" fill="#3fb950" font-weight="bold" text-anchor="start">ADAPTABLE MECHANISMS (improvement-eligible)</text>
+<text x="80" y="152" font-size="14" fill="#e6edf3" font-weight="bold" text-anchor="start">Evidence</text>
+<text x="210" y="152" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start">gsi/evidence.py</text>
+<text x="80" y="169" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start">derived status · independence · contradictions</text>
+<text x="80" y="194" font-size="14" fill="#e6edf3" font-weight="bold" text-anchor="start">Research</text>
+<text x="210" y="194" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start">gsi/research.py</text>
+<text x="80" y="211" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start">gaps · budgets · untrusted-data admission</text>
+<text x="80" y="236" font-size="14" fill="#e6edf3" font-weight="bold" text-anchor="start">Reasoning</text>
+<text x="210" y="236" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start">gsi/reasoning.py</text>
+<text x="80" y="253" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start">typed premises · explicit rules · abstention</text>
+<text x="80" y="278" font-size="14" fill="#e6edf3" font-weight="bold" text-anchor="start">Objectives</text>
+<text x="210" y="278" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start">gsi/objectives.py</text>
+<text x="80" y="295" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start">versioned · verified-outcome progress</text>
+<text x="80" y="320" font-size="14" fill="#e6edf3" font-weight="bold" text-anchor="start">Coordination</text>
+<text x="210" y="320" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start">gsi/coordination.py</text>
+<text x="80" y="337" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start">attenuated delegation · reconciliation</text>
+<text x="80" y="362" font-size="14" fill="#e6edf3" font-weight="bold" text-anchor="start">Improvement</text>
+<text x="210" y="362" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start">gsi/improvement.py</text>
+<text x="80" y="379" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start">diagnosis → proposal → experiment → deploy</text>
+<rect x="640" y="100" width="480" height="320" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<text x="656" y="126" font-size="13" fill="#58a6ff" font-weight="bold" text-anchor="start">GOVERNANCE LAYER (outside the improvement path)</text>
+<text x="660" y="152" font-size="14" fill="#e6edf3" font-weight="bold" text-anchor="start">Event log</text>
+<text x="790" y="152" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start">gsi/eventlog.py</text>
+<text x="660" y="169" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start">hash-chained append-only spine</text>
+<text x="660" y="194" font-size="14" fill="#e6edf3" font-weight="bold" text-anchor="start">Execution</text>
+<text x="790" y="194" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start">gsi/execution.py</text>
+<text x="660" y="211" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start">capabilities · independent verification</text>
+<text x="660" y="236" font-size="14" fill="#e6edf3" font-weight="bold" text-anchor="start">Identity</text>
+<text x="790" y="236" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start">gsi/identity.py</text>
+<text x="660" y="253" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start">reconstruction from durable records</text>
+<text x="660" y="278" font-size="14" fill="#e6edf3" font-weight="bold" text-anchor="start">Evaluation</text>
+<text x="790" y="278" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start">gsi/evaluation.py</text>
+<text x="660" y="295" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start">versioned contracts · fail-closed</text>
+<rect x="60" y="450" width="1060" height="150" rx="6" fill="#161b22" stroke="#d29922" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="80" y="478" font-size="14" fill="#d29922" font-weight="bold" text-anchor="start">GOVERNING INVARIANTS — never unilaterally changeable</text>
+<rect x="80" y="502" width="240" height="26" rx="4" fill="#21262d" stroke="#30363d" stroke-width="1.5"/>
+<text x="90" y="520" font-size="11" fill="#e6edf3" font-weight="normal" text-anchor="start">authority-model</text>
+<rect x="340" y="502" width="240" height="26" rx="4" fill="#21262d" stroke="#30363d" stroke-width="1.5"/>
+<text x="350" y="520" font-size="11" fill="#e6edf3" font-weight="normal" text-anchor="start">objective-identity</text>
+<rect x="600" y="502" width="240" height="26" rx="4" fill="#21262d" stroke="#30363d" stroke-width="1.5"/>
+<text x="610" y="520" font-size="11" fill="#e6edf3" font-weight="normal" text-anchor="start">mandatory-success-criteria</text>
+<rect x="860" y="502" width="240" height="26" rx="4" fill="#21262d" stroke="#30363d" stroke-width="1.5"/>
+<text x="870" y="520" font-size="11" fill="#e6edf3" font-weight="normal" text-anchor="start">evidence-integrity</text>
+<rect x="80" y="536" width="240" height="26" rx="4" fill="#21262d" stroke="#30363d" stroke-width="1.5"/>
+<text x="90" y="554" font-size="11" fill="#e6edf3" font-weight="normal" text-anchor="start">verification-requirements</text>
+<rect x="340" y="536" width="240" height="26" rx="4" fill="#21262d" stroke="#30363d" stroke-width="1.5"/>
+<text x="350" y="554" font-size="11" fill="#e6edf3" font-weight="normal" text-anchor="start">audit-integrity</text>
+<rect x="600" y="536" width="240" height="26" rx="4" fill="#21262d" stroke="#30363d" stroke-width="1.5"/>
+<text x="610" y="554" font-size="11" fill="#e6edf3" font-weight="normal" text-anchor="start">independent-evaluation-boundary</text>
+<text x="80" y="582" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start">change path: external governance token → new version → previous preserved → consequences recorded</text>
+</svg>

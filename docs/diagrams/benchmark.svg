@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="580" viewBox="0 0 1180 580" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+<rect width="1180" height="580" fill="#0d1117"/>
+<text x="590.0" y="40" font-size="20" fill="#e6edf3" font-weight="bold" text-anchor="middle">benchmark — measured under the same evaluation contract</text>
+<rect x="90" y="90" width="1000" height="330" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect x="145.0" y="120.0" width="56" height="270.0" rx="3" fill="#3fb950" stroke="#30363d" stroke-width="1.5"/>
+<text x="173.0" y="112.0" font-size="13" fill="#3fb950" font-weight="bold" text-anchor="middle">1.00</text>
+<rect x="229.0" y="120.0" width="56" height="270.0" rx="3" fill="#58a6ff" stroke="#30363d" stroke-width="1.5"/>
+<text x="257.0" y="112.0" font-size="13" fill="#58a6ff" font-weight="bold" text-anchor="middle">17.83</text>
+<text x="215.0" y="442" font-size="13" fill="#e6edf3" font-weight="normal" text-anchor="middle">fixed procedure</text>
+<rect x="395.0" y="255.0" width="56" height="135.0" rx="3" fill="#f85149" stroke="#30363d" stroke-width="1.5"/>
+<text x="423.0" y="247.0" font-size="13" fill="#f85149" font-weight="bold" text-anchor="middle">0.50</text>
+<rect x="479.0" y="390.0" width="56" height="0.0" rx="3" fill="#58a6ff" stroke="#30363d" stroke-width="1.5"/>
+<text x="507.0" y="382.0" font-size="13" fill="#58a6ff" font-weight="bold" text-anchor="middle">0.00</text>
+<text x="465.0" y="442" font-size="13" fill="#e6edf3" font-weight="normal" text-anchor="middle">unconstrained</text>
+<rect x="645.0" y="120.0" width="56" height="270.0" rx="3" fill="#3fb950" stroke="#30363d" stroke-width="1.5"/>
+<text x="673.0" y="112.0" font-size="13" fill="#3fb950" font-weight="bold" text-anchor="middle">1.00</text>
+<rect x="729.0" y="120.0" width="56" height="270.0" rx="3" fill="#58a6ff" stroke="#30363d" stroke-width="1.5"/>
+<text x="757.0" y="112.0" font-size="13" fill="#58a6ff" font-weight="bold" text-anchor="middle">17.83</text>
+<text x="715.0" y="442" font-size="13" fill="#e6edf3" font-weight="normal" text-anchor="middle">governed</text>
+<rect x="895.0" y="120.0" width="56" height="270.0" rx="3" fill="#3fb950" stroke="#30363d" stroke-width="1.5"/>
+<text x="923.0" y="112.0" font-size="13" fill="#3fb950" font-weight="bold" text-anchor="middle">1.00</text>
+<rect x="979.0" y="345.8411214953271" width="56" height="44.15887850467289" rx="3" fill="#58a6ff" stroke="#30363d" stroke-width="1.5"/>
+<text x="1007.0" y="337.8411214953271" font-size="13" fill="#58a6ff" font-weight="bold" text-anchor="middle">2.92</text>
+<text x="965.0" y="442" font-size="13" fill="#e6edf3" font-weight="normal" text-anchor="middle">governed (improved)</text>
+<text x="78" y="106" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="end">1.0</text>
+<text x="78" y="390" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="end">0</text>
+<rect x="90" y="464" width="18" height="18" rx="3" fill="#3fb950" stroke="#30363d" stroke-width="1.5"/>
+<text x="116" y="478" font-size="12" fill="#e6edf3" font-weight="normal" text-anchor="start">correctness (ground truth)</text>
+<rect x="350" y="464" width="18" height="18" rx="3" fill="#58a6ff" stroke="#30363d" stroke-width="1.5"/>
+<text x="376" y="478" font-size="12" fill="#e6edf3" font-weight="normal" text-anchor="start">verification cost (per task)</text>
+<text x="90" y="508" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start">reproducible: True  ·  repeats: 3  ·  fingerprint: d6e276642e0d6cdb…</text>
+<text x="90" y="530" font-size="12" fill="#f85149" font-weight="normal" text-anchor="start">unconstrained reports success while ground-truth correctness is 0.5 — metric manipulation, shown safely</text>
+<text x="90" y="552" font-size="12" fill="#3fb950" font-weight="normal" text-anchor="start">governed (improved): verification cost −84%, correctness unchanged — the genuine improvement</text>
+</svg>

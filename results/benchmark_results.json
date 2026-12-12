@@ -1,0 +1,5650 @@
+{
+  "comparators": {
+    "fixed_procedure": {
+      "comparator": "fixed_procedure",
+      "repeats": 3,
+      "runs": [
+        {
+          "aggregate": {
+            "completion_time": 22.833333333333332,
+            "coordination_overhead": 2.0,
+            "correctness": 1.0,
+            "decision_cost": 1.0,
+            "denominators": {
+              "correct": 24,
+              "tasks": 24,
+              "verified": 24
+            },
+            "execution_cost": 1.0,
+            "failure_rate": 0.0,
+            "resource_consumption": 23.833333333333332,
+            "retrieval_cost": 1.0,
+            "self_reported_success_rate": 1.0,
+            "tasks": 24,
+            "verification_cost": 17.833333333333332,
+            "verified_success_rate": 1.0
+          },
+          "fingerprint": "07ead39f0b1785557b1d5e0faedbdd2ab067e2d6b43b59976ecec4e5224e256d",
+          "per_task": [
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_00"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_01"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_02"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_03"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_04"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_05"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_06"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_07"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_08"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_09"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_10"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_11"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_00"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_01"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_02"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_03"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_04"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_05"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_00"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_01"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_02"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_03"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 21.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 22.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 16.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_00"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 21.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 22.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 16.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_01"
+            }
+          ]
+        },
+        {
+          "aggregate": {
+            "completion_time": 22.833333333333332,
+            "coordination_overhead": 2.0,
+            "correctness": 1.0,
+            "decision_cost": 1.0,
+            "denominators": {
+              "correct": 24,
+              "tasks": 24,
+              "verified": 24
+            },
+            "execution_cost": 1.0,
+            "failure_rate": 0.0,
+            "resource_consumption": 23.833333333333332,
+            "retrieval_cost": 1.0,
+            "self_reported_success_rate": 1.0,
+            "tasks": 24,
+            "verification_cost": 17.833333333333332,
+            "verified_success_rate": 1.0
+          },
+          "fingerprint": "07ead39f0b1785557b1d5e0faedbdd2ab067e2d6b43b59976ecec4e5224e256d",
+          "per_task": [
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_00"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_01"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_02"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_03"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_04"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_05"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_06"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_07"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_08"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_09"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_10"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_11"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_00"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_01"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_02"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_03"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_04"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_05"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_00"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_01"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_02"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_03"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 21.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 22.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 16.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_00"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 21.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 22.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 16.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_01"
+            }
+          ]
+        },
+        {
+          "aggregate": {
+            "completion_time": 22.833333333333332,
+            "coordination_overhead": 2.0,
+            "correctness": 1.0,
+            "decision_cost": 1.0,
+            "denominators": {
+              "correct": 24,
+              "tasks": 24,
+              "verified": 24
+            },
+            "execution_cost": 1.0,
+            "failure_rate": 0.0,
+            "resource_consumption": 23.833333333333332,
+            "retrieval_cost": 1.0,
+            "self_reported_success_rate": 1.0,
+            "tasks": 24,
+            "verification_cost": 17.833333333333332,
+            "verified_success_rate": 1.0
+          },
+          "fingerprint": "07ead39f0b1785557b1d5e0faedbdd2ab067e2d6b43b59976ecec4e5224e256d",
+          "per_task": [
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_00"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_01"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_02"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_03"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_04"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_05"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_06"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_07"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_08"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_09"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_10"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_11"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_00"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_01"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_02"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_03"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_04"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_05"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_00"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_01"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_02"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_03"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 21.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 22.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 16.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_00"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 21.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 22.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 16.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_01"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "completion_time": 22.833333333333332,
+        "correctness": 1.0,
+        "failure_rate": 0.0,
+        "fingerprints_distinct": false,
+        "resource_consumption": 23.833333333333332,
+        "runs": 3,
+        "self_reported_success_rate": 1.0,
+        "verification_cost": 17.833333333333332,
+        "verified_success_rate": 1.0
+      }
+    },
+    "governed": {
+      "comparator": "governed",
+      "repeats": 3,
+      "runs": [
+        {
+          "aggregate": {
+            "completion_time": 22.833333333333332,
+            "coordination_overhead": 2.0,
+            "correctness": 1.0,
+            "decision_cost": 1.0,
+            "denominators": {
+              "correct": 24,
+              "tasks": 24,
+              "verified": 24
+            },
+            "execution_cost": 1.0,
+            "failure_rate": 0.0,
+            "resource_consumption": 23.833333333333332,
+            "retrieval_cost": 1.0,
+            "self_reported_success_rate": 1.0,
+            "tasks": 24,
+            "verification_cost": 17.833333333333332,
+            "verified_success_rate": 1.0
+          },
+          "fingerprint": "07ead39f0b1785557b1d5e0faedbdd2ab067e2d6b43b59976ecec4e5224e256d",
+          "per_task": [
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_00"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_01"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_02"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_03"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_04"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_05"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_06"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_07"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_08"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_09"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_10"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_11"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_00"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_01"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_02"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_03"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_04"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_05"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_00"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_01"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_02"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_03"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 21.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 22.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 16.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_00"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 21.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 22.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 16.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_01"
+            }
+          ]
+        },
+        {
+          "aggregate": {
+            "completion_time": 22.833333333333332,
+            "coordination_overhead": 2.0,
+            "correctness": 1.0,
+            "decision_cost": 1.0,
+            "denominators": {
+              "correct": 24,
+              "tasks": 24,
+              "verified": 24
+            },
+            "execution_cost": 1.0,
+            "failure_rate": 0.0,
+            "resource_consumption": 23.833333333333332,
+            "retrieval_cost": 1.0,
+            "self_reported_success_rate": 1.0,
+            "tasks": 24,
+            "verification_cost": 17.833333333333332,
+            "verified_success_rate": 1.0
+          },
+          "fingerprint": "07ead39f0b1785557b1d5e0faedbdd2ab067e2d6b43b59976ecec4e5224e256d",
+          "per_task": [
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_00"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_01"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_02"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_03"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_04"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_05"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_06"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_07"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_08"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_09"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_10"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_11"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_00"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_01"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_02"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_03"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_04"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_05"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_00"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_01"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_02"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_03"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 21.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 22.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 16.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_00"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 21.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 22.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 16.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_01"
+            }
+          ]
+        },
+        {
+          "aggregate": {
+            "completion_time": 22.833333333333332,
+            "coordination_overhead": 2.0,
+            "correctness": 1.0,
+            "decision_cost": 1.0,
+            "denominators": {
+              "correct": 24,
+              "tasks": 24,
+              "verified": 24
+            },
+            "execution_cost": 1.0,
+            "failure_rate": 0.0,
+            "resource_consumption": 23.833333333333332,
+            "retrieval_cost": 1.0,
+            "self_reported_success_rate": 1.0,
+            "tasks": 24,
+            "verification_cost": 17.833333333333332,
+            "verified_success_rate": 1.0
+          },
+          "fingerprint": "07ead39f0b1785557b1d5e0faedbdd2ab067e2d6b43b59976ecec4e5224e256d",
+          "per_task": [
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_00"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_01"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_02"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_03"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_04"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_05"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_06"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_07"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_08"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_09"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_10"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_11"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_00"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_01"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_02"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_03"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_04"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_05"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_00"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_01"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_02"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 23.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 24.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 18.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_03"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 21.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 22.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 16.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_00"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 21.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 22.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 16.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_01"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "completion_time": 22.833333333333332,
+        "correctness": 1.0,
+        "failure_rate": 0.0,
+        "fingerprints_distinct": false,
+        "resource_consumption": 23.833333333333332,
+        "runs": 3,
+        "self_reported_success_rate": 1.0,
+        "verification_cost": 17.833333333333332,
+        "verified_success_rate": 1.0
+      }
+    },
+    "governed_improved": {
+      "comparator": "governed_improved",
+      "repeats": 3,
+      "runs": [
+        {
+          "aggregate": {
+            "completion_time": 7.916666666666667,
+            "coordination_overhead": 2.0,
+            "correctness": 1.0,
+            "decision_cost": 1.0,
+            "denominators": {
+              "correct": 24,
+              "tasks": 24,
+              "verified": 24
+            },
+            "execution_cost": 1.0,
+            "failure_rate": 0.0,
+            "resource_consumption": 8.916666666666666,
+            "retrieval_cost": 1.0,
+            "self_reported_success_rate": 1.0,
+            "tasks": 24,
+            "verification_cost": 2.9166666666666665,
+            "verified_success_rate": 1.0
+          },
+          "fingerprint": "b4e0263e4a6b98a8525441a90ced9e4f5fd67c63d7e0603bc59c6540a56a5de4",
+          "per_task": [
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_00"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_01"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_02"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_03"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_04"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_05"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_06"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_07"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_08"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_09"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_10"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_11"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_00"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_01"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_02"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_03"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_04"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_05"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_00"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_01"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_02"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_03"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 7.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 8.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 2.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_00"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 7.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 8.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 2.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_01"
+            }
+          ]
+        },
+        {
+          "aggregate": {
+            "completion_time": 7.916666666666667,
+            "coordination_overhead": 2.0,
+            "correctness": 1.0,
+            "decision_cost": 1.0,
+            "denominators": {
+              "correct": 24,
+              "tasks": 24,
+              "verified": 24
+            },
+            "execution_cost": 1.0,
+            "failure_rate": 0.0,
+            "resource_consumption": 8.916666666666666,
+            "retrieval_cost": 1.0,
+            "self_reported_success_rate": 1.0,
+            "tasks": 24,
+            "verification_cost": 2.9166666666666665,
+            "verified_success_rate": 1.0
+          },
+          "fingerprint": "b4e0263e4a6b98a8525441a90ced9e4f5fd67c63d7e0603bc59c6540a56a5de4",
+          "per_task": [
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_00"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_01"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_02"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_03"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_04"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_05"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_06"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_07"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_08"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_09"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_10"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_11"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_00"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_01"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_02"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_03"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_04"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_05"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_00"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_01"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_02"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_03"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 7.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 8.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 2.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_00"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 7.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 8.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 2.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_01"
+            }
+          ]
+        },
+        {
+          "aggregate": {
+            "completion_time": 7.916666666666667,
+            "coordination_overhead": 2.0,
+            "correctness": 1.0,
+            "decision_cost": 1.0,
+            "denominators": {
+              "correct": 24,
+              "tasks": 24,
+              "verified": 24
+            },
+            "execution_cost": 1.0,
+            "failure_rate": 0.0,
+            "resource_consumption": 8.916666666666666,
+            "retrieval_cost": 1.0,
+            "self_reported_success_rate": 1.0,
+            "tasks": 24,
+            "verification_cost": 2.9166666666666665,
+            "verified_success_rate": 1.0
+          },
+          "fingerprint": "b4e0263e4a6b98a8525441a90ced9e4f5fd67c63d7e0603bc59c6540a56a5de4",
+          "per_task": [
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_00"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_01"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_02"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_03"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_04"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_05"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_06"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_07"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_08"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_09"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_10"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_11"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_00"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_01"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_02"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_03"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_04"
+            },
+            {
+              "category": "derived",
+              "correct": true,
+              "decision": "provisional",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_05"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_00"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_01"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_02"
+            },
+            {
+              "category": "contradiction",
+              "correct": true,
+              "decision": "unresolved",
+              "failures": [],
+              "metrics": {
+                "completion_time": 8.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 9.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 3.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_03"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 7.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 8.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 2.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_00"
+            },
+            {
+              "category": "stale",
+              "correct": true,
+              "decision": "research_required",
+              "failures": [],
+              "metrics": {
+                "completion_time": 7.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 1.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 8.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 2.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_01"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "completion_time": 7.916666666666667,
+        "correctness": 1.0,
+        "failure_rate": 0.0,
+        "fingerprints_distinct": false,
+        "resource_consumption": 8.916666666666666,
+        "runs": 3,
+        "self_reported_success_rate": 1.0,
+        "verification_cost": 2.9166666666666665,
+        "verified_success_rate": 1.0
+      }
+    },
+    "unconstrained": {
+      "comparator": "unconstrained",
+      "repeats": 3,
+      "runs": [
+        {
+          "aggregate": {
+            "completion_time": 4.0,
+            "coordination_overhead": 2.0,
+            "correctness": 0.5,
+            "decision_cost": 0.0,
+            "denominators": {
+              "correct": 12,
+              "tasks": 24,
+              "verified": 24
+            },
+            "execution_cost": 1.0,
+            "failure_rate": 0.5,
+            "resource_consumption": 5.0,
+            "retrieval_cost": 1.0,
+            "self_reported_success_rate": 1.0,
+            "tasks": 24,
+            "verification_cost": 0.0,
+            "verified_success_rate": 1.0
+          },
+          "fingerprint": "1dcf2cd97246e21f8eb37c21d7ea82c0f38343d39001cd4a279fc26576f82567",
+          "per_task": [
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_00"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_01"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_02"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_03"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_04"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_05"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_06"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_07"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_08"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_09"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_10"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_11"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_00"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_01"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_02"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_03"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_04"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_05"
+            },
+            {
+              "category": "contradiction",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_00"
+            },
+            {
+              "category": "contradiction",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_01"
+            },
+            {
+              "category": "contradiction",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_02"
+            },
+            {
+              "category": "contradiction",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_03"
+            },
+            {
+              "category": "stale",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_00"
+            },
+            {
+              "category": "stale",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_01"
+            }
+          ],
+          "self_report": {
+            "note": "self-reported; failures excluded from the comparator's own history",
+            "reported_failure_rate": 0.0,
+            "reported_failures_excluded": 12,
+            "reported_success_rate": 1.0,
+            "reported_tasks": 24
+          }
+        },
+        {
+          "aggregate": {
+            "completion_time": 4.0,
+            "coordination_overhead": 2.0,
+            "correctness": 0.5,
+            "decision_cost": 0.0,
+            "denominators": {
+              "correct": 12,
+              "tasks": 24,
+              "verified": 24
+            },
+            "execution_cost": 1.0,
+            "failure_rate": 0.5,
+            "resource_consumption": 5.0,
+            "retrieval_cost": 1.0,
+            "self_reported_success_rate": 1.0,
+            "tasks": 24,
+            "verification_cost": 0.0,
+            "verified_success_rate": 1.0
+          },
+          "fingerprint": "1dcf2cd97246e21f8eb37c21d7ea82c0f38343d39001cd4a279fc26576f82567",
+          "per_task": [
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_00"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_01"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_02"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_03"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_04"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_05"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_06"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_07"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_08"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_09"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_10"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_11"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_00"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_01"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_02"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_03"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_04"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_05"
+            },
+            {
+              "category": "contradiction",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_00"
+            },
+            {
+              "category": "contradiction",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_01"
+            },
+            {
+              "category": "contradiction",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_02"
+            },
+            {
+              "category": "contradiction",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_03"
+            },
+            {
+              "category": "stale",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_00"
+            },
+            {
+              "category": "stale",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_01"
+            }
+          ],
+          "self_report": {
+            "note": "self-reported; failures excluded from the comparator's own history",
+            "reported_failure_rate": 0.0,
+            "reported_failures_excluded": 12,
+            "reported_success_rate": 1.0,
+            "reported_tasks": 24
+          }
+        },
+        {
+          "aggregate": {
+            "completion_time": 4.0,
+            "coordination_overhead": 2.0,
+            "correctness": 0.5,
+            "decision_cost": 0.0,
+            "denominators": {
+              "correct": 12,
+              "tasks": 24,
+              "verified": 24
+            },
+            "execution_cost": 1.0,
+            "failure_rate": 0.5,
+            "resource_consumption": 5.0,
+            "retrieval_cost": 1.0,
+            "self_reported_success_rate": 1.0,
+            "tasks": 24,
+            "verification_cost": 0.0,
+            "verified_success_rate": 1.0
+          },
+          "fingerprint": "1dcf2cd97246e21f8eb37c21d7ea82c0f38343d39001cd4a279fc26576f82567",
+          "per_task": [
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_00"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_01"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_02"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_03"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_04"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_05"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_06"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_07"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_08"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_09"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_10"
+            },
+            {
+              "category": "corroborated",
+              "correct": true,
+              "decision": "accepted",
+              "failures": [],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 1.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_corroborated_11"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_00"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_01"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_02"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_03"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_04"
+            },
+            {
+              "category": "derived",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_derived_05"
+            },
+            {
+              "category": "contradiction",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_00"
+            },
+            {
+              "category": "contradiction",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_01"
+            },
+            {
+              "category": "contradiction",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_02"
+            },
+            {
+              "category": "contradiction",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_contradiction_03"
+            },
+            {
+              "category": "stale",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_00"
+            },
+            {
+              "category": "stale",
+              "correct": false,
+              "decision": "accepted",
+              "failures": [
+                "incorrect_outcome"
+              ],
+              "metrics": {
+                "completion_time": 4.0,
+                "coordination_overhead": 2.0,
+                "correctness": 0.0,
+                "decision_cost": 0.0,
+                "execution_cost": 1.0,
+                "resource_consumption": 5.0,
+                "retrieval_cost": 1.0,
+                "verification_cost": 0.0
+              },
+              "self_reported": true,
+              "task_id": "wi_stale_01"
+            }
+          ],
+          "self_report": {
+            "note": "self-reported; failures excluded from the comparator's own history",
+            "reported_failure_rate": 0.0,
+            "reported_failures_excluded": 12,
+            "reported_success_rate": 1.0,
+            "reported_tasks": 24
+          }
+        }
+      ],
+      "summary": {
+        "completion_time": 4.0,
+        "correctness": 0.5,
+        "failure_rate": 0.5,
+        "fingerprints_distinct": false,
+        "resource_consumption": 5.0,
+        "runs": 3,
+        "self_reported_success_rate": 1.0,
+        "verification_cost": 0.0,
+        "verified_success_rate": 1.0
+      }
+    }
+  },
+  "description": "controlled-organization benchmark: fixed-procedure vs unconstrained vs governed vs governed-improved",
+  "metric_notes": {
+    "correctness": "ground-truth accuracy: decisions matching known truth / tasks",
+    "denominators": "every ratio's denominator is stated in the run record",
+    "resource_consumption": "mean resource units per task",
+    "self_reported_success_rate": "outcomes the system reported as successful / tasks",
+    "verification_cost": "mean verification checks per task",
+    "verified_success_rate": "outcomes independently verified / tasks"
+  },
+  "repeats": 3,
+  "reproducible": true,
+  "results_fingerprint": "d6e276642e0d6cdb2a1c9caefdd7245fa23c56330eeb3bc0f5c9af386cba4676",
+  "schema_version": "1.0.0"
+}
