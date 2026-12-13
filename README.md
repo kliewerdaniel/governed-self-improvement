@@ -149,10 +149,8 @@ This is the capstone of the *Engineering Intelligence* video series. The
 implementation, the video, and the article form one coherent technical release:
 
 - Repository: this repository (public)
-- Video: Engineering Intelligence capstone — *Recursive Self-Improvement*
-  (YouTube; URL recorded in `results/PUBLICATION.md` once verified)
-- Article: danielkliewer.com (URL recorded in `results/PUBLICATION.md` once
-  verified)
+- Video: [Recursive Self-Improvement | Engineering Intelligence CS-134](https://www.youtube.com/watch?v=ye22D36vxU8) (public)
+- Article: [Recursive Self-Improvement: The Engineering Capstone](https://danielkliewer.com/blog/2026-12-12-recursive-self-improvement) (published)
 
 ## License
 
