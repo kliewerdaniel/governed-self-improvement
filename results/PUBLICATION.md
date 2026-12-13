@@ -8,7 +8,7 @@ requests after publication; none are placeholders.
 - **Project:** Recursive Self-Improvement: Building an Autonomous System That
   Improves Itself (Engineering Intelligence capstone, CS-134)
 - **GitHub repository:** https://github.com/kliewerdaniel/governed-self-improvement
-  (public; tag `v0.1.0`; 57/57 tests passing at publication)
+  (public; tags `v0.1.0` (implementation) and `v1.0.0` (publicly released capstone); 57/57 tests passing at publication)
 - **YouTube video:** https://www.youtube.com/watch?v=ye22D36vxU8
   (public; 557.12 s; category 28; 10 tags; 25 chapters; thumbnail from the
   delivered film's cover frame; description links repository + article)
